@@ -1,0 +1,44 @@
+touch .gitignore
+```
+
+Open it and paste this:
+```
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+rag-doc-qa/
+ENV/
+
+# Data files (can b large)
+data/*.pdf
+
+# Vector database
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Test files
+test_setup.py
